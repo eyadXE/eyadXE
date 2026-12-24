@@ -2,7 +2,7 @@
 
 **AI Engineer · LLM agents, RAG and computer vision · IEEE-published researcher**
 
-I build AI systems and measure whether they work. Currently an **AI Engineering Resident at Finaira** (fintech) and an open-source research contributor at **Cohere Labs** (AI safety and interpretability). BSc Computer Science at MSA University, Cairo, GPA 3.7, graduating in 2027.
+I build AI systems and measure whether they work. What I love most is **interpretability**: finding out why a model gave the answer it did. You can [open up a small neural network](https://eyadxe.github.io/#inside) on my site. Currently an **AI Engineering Resident at Finaira** (fintech) and an open-source research contributor at **Cohere Labs** (AI safety and interpretability). BSc Computer Science at MSA University, Cairo, GPA 3.7, graduating in 2027.
 
 **Open to AI Engineer, ML Engineer and LLM Developer roles.**
 

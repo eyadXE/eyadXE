@@ -1,127 +1,107 @@
-<h1 align="center">Hi, I'm Eyad Magdy Kamal ⚡</h1>
+# Eyad Magdy Kamal
 
-<h3 align="center">
-  AI Engineer · LLM Agent Developer · Machine Learning Engineer · IEEE-Published Researcher
-</h3>
+**AI Engineer · LLM agents, RAG and computer vision · IEEE-published researcher**
 
-<p align="center">
-  <a href="https://eyadxe.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-eyadxe.github.io-6366f1?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/eyad-magdy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:eyadmagdywork@gmail.com"><img src="https://img.shields.io/badge/Email-eyadmagdywork%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+I build AI systems and measure whether they work. Currently an **AI Engineering Resident at Finaira** (fintech) and an open-source research contributor at **Cohere Labs** (AI safety and interpretability). BSc Computer Science at MSA University, Cairo, GPA 3.7, graduating in 2027.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?id=EyadXE.EyadXE&color=6366f1&style=flat-square" alt="Profile views" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/BSc_Computer_Science-MSA_University_GPA_3.7-22d3ee?style=flat-square" alt="Education" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/IEEE_Publications-2-fbbf24?style=flat-square" alt="Publications" />
-</p>
+**Open to AI Engineer, ML Engineer and LLM Developer roles.**
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-eyadxe.github.io-4f46e5?style=flat-square)](https://eyadxe.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-eyad--magdy-0a66c2?style=flat-square)](https://www.linkedin.com/in/eyad-magdy/) [![Email](https://img.shields.io/badge/Email-eyadmagdywork%40gmail.com-444444?style=flat-square)](mailto:eyadmagdywork@gmail.com)
 
-### 🚀 About Me
+**Jump to:** [Start here](#start-here) · [LLM agents](#llm-agents) · [RAG and NLP](#rag-and-nlp) · [Computer vision](#computer-vision-and-deep-learning) · [Full-stack AI](#full-stack-ai-products) · [Publications](#publications) · [Experience](#experience)
 
-- 🤖 I build **production LLM agents**, **RAG systems** and **automation workflows** — including a **production SaaS product** (Finexa).
-- 🏭 AI & Automation intern at **Exology Pioneer Program**.
-- 📄 **2× IEEE author** (ICAIII 2026): dynamic-SMOTE hybrid oversampling + ML/DL survey for Network Intrusion Detection.
-- 🔐 I care about **LLM safety**: prompt-injection-proof guardrails enforced in code, fail-closed PII gateways, human-in-the-loop approvals, LLM-as-Judge evaluation.
-- 🎓 BSc Computer Science @ MSA University (GPA 3.7, expected 2027) — research focus on ML, DL and NLP.
-- 🏆 3rd Place — DeepMind university event (population forecasting model, <2% error).
+## Start here
 
----
+Three projects that show how I work.
 
-### 🌟 Featured Projects
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/eyadXE/NLP_Project/blob/main/NLP_Project/REPORT.md"><img src="assets/rag.png" alt="At 32k tokens: F1 0.70 with 34,786 input tokens for the full document, 0.75 with 1,390 for dense retrieval"></a>
+      <h3><a href="https://github.com/eyadXE/NLP_Project/blob/main/NLP_Project/REPORT.md">RAG vs. long context</a></h3>
+      <p>When is retrieval worth it? A controlled study over 12,000 LLM calls.</p>
+      <p><b>Result:</b> at 32k tokens, dense retrieval was more accurate than reading the whole document, with <b>25x fewer input tokens</b>.</p>
+      <p><sub>Qwen3.5 · Ollama · BGE · BM25 · HotpotQA</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/eyadXE/Face_Emotion_Recognition"><img src="assets/emotion.png" alt="Emotion recognition app with an explanation of the prediction"></a>
+      <h3><a href="https://github.com/eyadXE/Face_Emotion_Recognition">Facial emotion recognition</a></h3>
+      <p>Four custom networks against four pretrained ones, compared with proper statistics.</p>
+      <p><b>Result:</b> a <b>72.8%</b> calibrated ensemble on FER2013, and a 4.7M-parameter custom CNN statistically level with a 21.7M ViT.</p>
+      <p><sub>PyTorch · ONNX · FastAPI · Docker · CI</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/eyadXE/AnatoMotion"><img src="assets/anatomotion.png" alt="Touch-free 3D anatomy viewer"></a>
+      <h3><a href="https://github.com/eyadXE/AnatoMotion">AnatoMotion</a></h3>
+      <p>A 3D anatomy tutor controlled by hand, pen and gaze through one webcam.</p>
+      <p><b>Result:</b> a CNN trained from scratch, with false positives in a real empty room cut from <b>368 to 0 in 452 frames</b>.</p>
+      <p><sub>OpenCV · MediaPipe · ONNX · React · three.js</sub></p>
+    </td>
+  </tr>
+</table>
 
-#### 🤖 AI Agents & Tool-Calling
-| Project | What it does | Stack |
+## LLM agents
+
+| Project | What it shows | Stack |
 |---|---|---|
-| [**FinexaAgent**](https://github.com/eyadXE/FinexaAgent) 💼 | Production SaaS: Arabic/English accounting via Telegram — agentic classify-then-dispatch (not ReAct, by design), adaptive memory (75%→95% confidence), voice + receipt OCR, Railway deployment | FastAPI · LangChain · Groq · PostgreSQL |
-| [**support-agent-langgraph**](https://github.com/eyadXE/support-agent-langgraph) 🛒 | LangGraph e-commerce agent: RAG over local embeddings, refund HITL interrupts, LLM-as-judge evals, n8n replica | LangGraph · RAG · n8n · Docker |
-| [**banking-assistant**](https://github.com/eyadXE/banking-assistant) 🏦 | Banking77 intent classifier + hand-written tool-calling loop whose transfer guardrails are enforced in code, not the prompt — survives a documented prompt-injection attack | Prompt Engineering · OpenRouter · Gemini |
+| [**Finexa**](https://github.com/eyadXE/FinexaAgent) | Accounting assistant for small businesses, working through Telegram in Arabic and English. Takes text, voice notes and receipt photos, and learns each user's categories. | FastAPI · LangChain · Groq · Railway |
+| [**Support agent**](https://github.com/eyadXE/support-agent-langgraph) | E-commerce agent that answers from tools and documents, and pauses for human approval before any refund. Evaluated with an LLM judge, and rebuilt in n8n for comparison. | LangGraph · RAG · n8n · Docker |
+| [**Banking assistant**](https://github.com/eyadXE/banking-assistant) | Transfer limits are enforced in code, not in the prompt, so a documented prompt-injection attack moves no money. 15 test cases score both the outcome and the process. | Tool calling · Gemini · FastAPI |
 
-#### 🔎 RAG & Retrieval
-| Project | What it does | Stack |
+## RAG and NLP
+
+| Project | What it shows | Stack |
 |---|---|---|
-| [**RKO**](https://github.com/eyadXE/RKO) 📄 | Resume Keyword Optimizer & AI career advisor — live job scraping, from-scratch TF-IDF/inverted-index engine, dual ATS scoring | FastAPI · Llama 3.3 70B · NLP |
-| [**WikiSearch_RAG_App**](https://github.com/eyadXE/WikiSearch_RAG_App) 📚 | Wikipedia-grounded RAG chatbot — hand-rolled retrieval/chunking pipeline (not a black-box chain), strict context-only answering to minimize hallucination | FastAPI · Groq · Wikipedia API |
+| [**RAG vs. long context**](https://github.com/eyadXE/NLP_Project/blob/main/NLP_Project/REPORT.md) | Which retriever, how many passages and which question types make retrieval pay off, with bootstrap intervals and an error breakdown. | Ollama · BGE · BM25 |
+| [**AI-Gov**](https://github.com/eyadXE/AI-Gov) | Privacy gateway that detects personal data, replaces it before the LLM call, and blocks the request if anything would leak. | GLiNER · Chroma · FastAPI |
+| [**WikiSearch**](https://github.com/eyadXE/WikiSearch_RAG_App) | Question answering grounded in Wikipedia, with each retrieval step written by hand instead of hidden in a framework. | Groq · FastAPI |
+| [**RKO**](https://github.com/eyadXE/RKO) | Matches a CV to live job posts, with a TF-IDF search engine built from scratch. *Joint project with [Adel Sobhy](https://github.com/AdelSobhy).* | Llama 3.3 · FastAPI · Streamlit |
 
-#### 🧾 Document Intelligence & OCR
-| Project | What it does | Stack |
+## Computer vision and deep learning
+
+| Project | What it shows | Stack |
 |---|---|---|
-| [**hospitality-operations-demos**](https://github.com/eyadXE/hospitality-operations-demos) 🧾 | Hospitality operations system: local OCR invoice extraction with sanity checks + MRZ (ICAO 9303) onboarding document validation — privacy-first, nothing leaves the machine | Tesseract · MRZ · Rules Engine |
+| [**Facial emotion recognition**](https://github.com/eyadXE/Face_Emotion_Recognition) | Confidence intervals, significance tests, calibration and explanations, served through an API. | PyTorch · ONNX · Docker |
+| [**AnatoMotion**](https://github.com/eyadXE/AnatoMotion) | Real-time hand, face and gaze tracking on a laptop CPU, with a user study. | OpenCV · MediaPipe · React |
+| [**What accuracy doesn't tell you**](https://github.com/eyadXE/what-accuracy-doesnt-tell-you) | Seven models show how calibration and out-of-distribution behaviour hide behind one accuracy number. [Read the article](https://eyadxe.github.io/blog.html). | PyTorch |
+| [**Chest X-ray classification**](https://github.com/eyadXE/Pneumonia-APP) | Five architectures over four classes. I led the team and built the best model, EfficientNet-B3 with attention (97.3%). [Live demo](https://huggingface.co/spaces/eyad222/Pnu_App). | PyTorch · Hugging Face |
+| [**Self-driving car**](https://github.com/eyadXE/Self-Driving-Car) | Steers a simulated car from camera images by imitating a human driver. | PyTorch · Flask |
 
-#### 🔐 AI Security & Privacy
-| Project | What it does | Stack |
+## Full-stack AI products
+
+| Project | What it shows | Stack |
 |---|---|---|
-| [**AI-Gov**](https://github.com/eyadXE/AI-Gov) 🔐 | Privacy-preserving RAG gateway — PII never leaves your process; fail-closed leakage validation between app & any LLM | GLiNER · FastAPI · Chroma |
+| [**Production planning**](https://github.com/eyadXE/ai-production-planning-system) | Turns a plain-language request into a priced production plan. The LLM only reads the request; a rules engine computes every number and people approve it. | Next.js · FastAPI · SQLAlchemy |
+| [**Document checks**](https://github.com/eyadXE/hospitality-operations-demos) | Reads invoices and passports locally with OCR, then approves or flags them with explicit rules. | Tesseract · FastAPI |
+| [**Budget management**](https://github.com/eyadXE/budget-management-system) | From requirements to a working demo, with spending limits, approval routing and an audit trail. | FastAPI · Docker |
 
-#### 🏭 Full-Stack AI Platforms
-| Project | What it does | Stack |
+[See all repositories](https://github.com/eyadXE?tab=repositories)
+
+## Publications
+
+1. **Characterizing Redundancy in RAG: A Taxonomy of Semantic and Inferential Overlap.** MIUCC 2026, IEEE. [DOI](https://doi.org/10.1109/MIUCC70118.2026.11794671)
+2. **A Hybrid Oversampling Framework for Addressing Class Severe Imbalance in Network Intrusion Detection Systems Using Dynamic SMOTE.** ICAIII 2026, IEEE. [DOI](https://doi.org/10.1109/ICAIII69475.2026.11521185) · [Code](https://github.com/eyadXE/DSmote) · [Demo](https://huggingface.co/spaces/eyad222/DSMOTE)
+3. **From Data to Defense: An Analytical Overview of Machine and Deep Learning Models for Network Intrusion Detection Systems.** ICAIII 2026, IEEE. [DOI](https://doi.org/10.1109/ICAIII69475.2026.11521722)
+
+## Experience
+
+| Role | Where | When |
 |---|---|---|
-| [**ai-production-planning-system**](https://github.com/eyadXE/ai-production-planning-system) 🏗️ | AI-assisted production planning for a steel fabrication company — deterministic pricing engine the LLM can never compute or approve through, 5-gate approval workflow, full auth + tracking board | Next.js · FastAPI · SQLAlchemy · JWT |
+| AI Engineering Resident | Finaira, Cairo | Oct 2026 – present |
+| Open-source research contributor | Cohere Labs, remote | 2026 – present |
+| AI and automation intern | Exology Pioneer Program, Cairo | Mar – Aug 2026 |
+| Machine learning intern | Orange Digital Center Egypt, Cairo | Sep – Oct 2024 |
 
-➡️ [See all repositories →](https://github.com/eyadXE?tab=repositories)
+## Skills
 
----
+- **LLM engineering:** LangChain, LangGraph, tool calling, RAG, structured outputs, evaluation, guardrails
+- **Machine learning:** PyTorch, TensorFlow, scikit-learn, Hugging Face, ONNX, OpenCV, MediaPipe
+- **Software:** Python, C, C++, SQL, FastAPI, Docker, PostgreSQL, MongoDB, Git, GitHub Actions, AWS
 
-### 🛠️ Tech Stack
+**Certifications:** Machine Learning Specialization (Stanford and DeepLearning.AI) · CCNA courses (Cisco) · Mathematics for ML: Linear Algebra (Imperial College London)
 
-**Languages:** Python (Advanced) · C · C++ · SQL · Bash
-
-**AI / LLM:** LangChain · LangGraph · Agentic Workflows · Tool Calling · Human-in-the-Loop · RAG · Prompt Engineering
-**Providers:** Groq · OpenAI · Google Gemini · OpenRouter · Structured Outputs
-**Safety & Evals:** Outcome vs Process Evaluation · LLM-as-Judge · Prompt-Injection Defense · Guardrails
-**ML/DL:** PyTorch · TensorFlow · Keras · Scikit-learn · Hugging Face Transformers
-**NLP/CV:** NLI · TF-IDF · Semantic Search · SentenceTransformers · OpenCV · YOLO · Tesseract OCR · MRZ
-**Backend/Cloud:** FastAPI · Flask · Streamlit · Docker · Railway · AWS · PostgreSQL · MongoDB · n8n
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,fastapi,docker,aws,tensorflow,pytorch,opencv,postgres,mongodb,git,github,vscode,jupyter" height="35" alt="tech stack" />
-</p>
+**Languages:** Arabic (native) · English (C1)
 
 ---
 
-### 💼 Experience Highlights
-
-- **Exology Pioneer Program** *(Aug 2026)* — AI & Automation intern. Built an LLM banking assistant whose transfer guardrails survive prompt injection by design, plus RAG support-agent, budget-management and document-intelligence systems.
-- **Orange Digital Center Egypt** *(Sep–Oct 2024)* — ML intern. Scikit-learn pipelines, feature engineering and EDA on real-world datasets.
-- **IEEE Student Branch, MSA** *(Oct 2024 – Feb 2025)* — Technical team member. Workshops and peer mentoring in AI/ML.
-
----
-
-### 📄 Publications
-
-1. *"A Hybrid Oversampling Framework for Addressing Class Severe Imbalance in Network Intrusion Detection Systems Using Dynamic SMOTE"* — Proc. ICAIII 2026, IEEE · [DOI: 10.1109/ICAIII69475.2026.11521185](https://doi.org/10.1109/ICAIII69475.2026.11521185)
-2. *"From Data to Defense: An Analytical Overview of Machine and Deep Learning Models for Network Intrusion Detection Systems"* — Proc. ICAIII 2026, IEEE · [DOI: 10.1109/ICAIII69475.2026.11521722](https://doi.org/10.1109/ICAIII69475.2026.11521722)
-
----
-
-### 📜 Certifications
-
-`ML Specialization — Stanford/DeepLearning.AI` · `Advanced Learning Algorithms — Stanford` · `CCNA — Cisco` · `AWS Educate` · `Mathematics for ML — Imperial College London` · `EF SET English C1`
-
----
-
-### 🔥 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=EyadXE&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=5&order=3" height="165" alt="GitHub streak" />
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EyadXE&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=EyadXE&show_icons=true&theme=default&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EyadXE&layout=compact&theme=dark&hide_border=true" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EyadXE&layout=compact&theme=default&hide_border=true" height="165" alt="Top languages" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-  📫 Reach me at <strong>eyadmagdywork@gmail.com</strong> — open to AI Engineer / ML Engineer / LLM Developer roles.
-</p>
+**Hiring?** The quickest way to reach me is [eyadmagdywork@gmail.com](mailto:eyadmagdywork@gmail.com).

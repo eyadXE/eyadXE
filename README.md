@@ -6,7 +6,7 @@ I work on LLM agents, RAG systems and computer vision. I also do research, and i
 
 **Open to AI Engineer, ML Engineer and LLM Developer roles.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-eyadxe.github.io-4f46e5?style=flat-square)](https://eyadxe.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-eyad--magdy-0a66c2?style=flat-square)](https://www.linkedin.com/in/eyad-magdy/) [![Email](https://img.shields.io/badge/Email-eyadmagdywork%40gmail.com-444444?style=flat-square)](mailto:eyadmagdywork@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-eyadxe.github.io-1366c2?style=flat-square)](https://eyadxe.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-eyad--magdy-0e4395?style=flat-square)](https://www.linkedin.com/in/eyad-magdy/) [![Email](https://img.shields.io/badge/Email-eyadmagdywork%40gmail.com-181a31?style=flat-square)](mailto:eyadmagdywork@gmail.com)
 
 **Jump to:** [Start here](#start-here) · [LLM agents](#llm-agents) · [RAG and NLP](#rag-and-nlp) · [Computer vision](#computer-vision-and-deep-learning) · [Full-stack AI](#full-stack-ai-products) · [Publications](#publications) · [Experience](#experience)
 
@@ -14,26 +14,35 @@ I work on LLM agents, RAG systems and computer vision. I also do research, and i
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/eyadXE/FinexaAgent"><img src="assets/finexa.png" alt="Finexa dashboard with revenue, expenses and spending by category"></a>
       <h3><a href="https://github.com/eyadXE/FinexaAgent">Finexa</a></h3>
       <p>AI accounting assistant on Telegram for small businesses, in Arabic and English.</p>
       <p>Extracts <b>14 accounting fields</b> from a message or voice note and validates them with 5 rules.</p>
       <p><sub>LangChain · Groq · Whisper · FastAPI</sub></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/eyadXE/banking-assistant"><img src="assets/banking.png" alt="A prompt-injection request is escalated to a human and the balance stays at $420.50"></a>
       <h3><a href="https://github.com/eyadXE/banking-assistant">Banking assistant</a></h3>
       <p>AI chat assistant for a digital bank, with transfer limits checked in code.</p>
       <p>Passed <b>15 of 15</b> evaluation cases on outcome, including a prompt injection test.</p>
       <p><sub>Tool calling · Gemini · FastAPI</sub></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/eyadXE/AnatoMotion"><img src="assets/anatomotion.png" alt="Touch-free 3D anatomy viewer"></a>
       <h3><a href="https://github.com/eyadXE/AnatoMotion">AnatoMotion</a></h3>
       <p>Touch-free 3D anatomy tutor using hand, pen and gaze tracking from one webcam.</p>
       <p>CNN trained from scratch, with <b>0 false positives in 452 frames</b> of an empty room.</p>
       <p><sub>OpenCV · MediaPipe · ONNX · React</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/eyadXE/ai-production-planning-system"><img src="assets/planning.png" alt="Production planning manager dashboard"></a>
+      <h3><a href="https://github.com/eyadXE/ai-production-planning-system">Production planning</a></h3>
+      <p>Full-stack platform that turns client requests into production plans for a steel fabrication company.</p>
+      <p>An LLM extracts the request, a rules engine calculates price and schedule, and managers approve. <b>68 tests</b>.</p>
+      <p><sub>Next.js · FastAPI · SQLAlchemy · Gemini</sub></p>
     </td>
   </tr>
 </table>
